@@ -34,17 +34,17 @@
 
 ---
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C601%20hrs%2020%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C601%20hrs%2030%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-76%20hrs%205%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-76%20hrs%209%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-8.66%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 263.4 kB Used in GitHub's Storage 
+> 📦 228.9 kB Used in GitHub's Storage 
  > 
 > 🏆 1,169 Contributions in the Year 2026
  > 
@@ -52,14 +52,14 @@
  > 
 > 📜 103 Public Repositories 
  > 
-> 🔑 56 Private Repositories 
+> 🔑 55 Private Repositories 
  > 
 **I'm a Night 🦉** 
 
 ```text
 🌞 Morning                3274 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.13 % 
 🌆 Daytime                6401 commits        ███████░░░░░░░░░░░░░░░░░░   29.58 % 
-🌃 Evening                10442 commits       ████████████░░░░░░░░░░░░░   48.26 % 
+🌃 Evening                10443 commits       ████████████░░░░░░░░░░░░░   48.26 % 
 🌙 Night                  1522 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   07.03 % 
 ```
 
@@ -70,23 +70,42 @@
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-No Activity Tracked This Week
+Bash                     5 mins              ██████████████░░░░░░░░░░░   57.21 % 
+Markdown                 4 mins              ███████████░░░░░░░░░░░░░░   42.70 % 
+TOML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
+JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
 
 🔥 Editors: 
-No Activity Tracked This Week
+Cursor                   9 mins              █████████████████████████   100.00 % 
 
 💻 Operating System: 
-No Activity Tracked This Week
+Mac                      9 mins              █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 4 mins (42.84%)
+
+✍️ 482 lines written by AI, 0 lines written by hand (100.0% AI-written)
+
+🔤 0 Input Tokens, 0 Output Tokens
+
+💵 $0.00 Estimated AI Cost This Week
+
+🧠 1 AI Sessions, 1 AI Prompts
+
+Claude-Sonnet            483 lines           █████████████████████████   100.00 % 
+
+🔎 AI Coding Insights:
+🤖 AI-Driven — 100.0% of written lines came from AI
+📝 Concise Prompter — average 131 characters per prompt
+🎯 One-Shot Prompter — average 1 prompts per session
+🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 15/12/2026 19:00:04 UTC
+ Last Updated on 16/12/2026 11:26:31 UTC
 <!--END_SECTION:waka-->
 
 **These Readme stats are generated using github action [awesome-readme-stats](https://github.com/anmol098/waka-readme-stats)**
