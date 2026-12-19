@@ -34,11 +34,11 @@
 
 ---
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C601%20hrs%2030%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C603%20hrs%202%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-76%20hrs%209%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-77%20hrs%2037%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-8.75%20million%20lines%20of%20code-blue?style=flat)
 
@@ -70,42 +70,44 @@
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-Bash                     5 mins              ██████████████░░░░░░░░░░░   57.21 % 
-Markdown                 4 mins              ███████████░░░░░░░░░░░░░░   42.70 % 
-TOML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.05 % 
-JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+JSON                     36 mins             █████████░░░░░░░░░░░░░░░░   35.24 % 
+Text                     29 mins             ███████░░░░░░░░░░░░░░░░░░   28.95 % 
+Markdown                 28 mins             ███████░░░░░░░░░░░░░░░░░░   28.02 % 
+Bash                     5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.41 % 
+TypeScript               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.34 % 
 
 🔥 Editors: 
-Cursor                   9 mins              █████████████████████████   100.00 % 
+Cursor                   1 hr 42 mins        █████████████████████████   100.00 % 
 
 💻 Operating System: 
-Mac                      9 mins              █████████████████████████   100.00 % 
+Mac                      1 hr 42 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 mins (42.84%)
+⏱ AI Coding Time: 1 hr 32 mins (90.25%)
 
-✍️ 482 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 586 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
 🔤 0 Input Tokens, 0 Output Tokens
 
 💵 $0.00 Estimated AI Cost This Week
 
-🧠 1 AI Sessions, 1 AI Prompts
+🧠 5 AI Sessions, 16 AI Prompts
 
-Claude-Sonnet            483 lines           █████████████████████████   100.00 % 
+Claude-Sonnet            483 lines           █████████████████████░░░░   82.28 % 
+Grok                     104 lines           ████░░░░░░░░░░░░░░░░░░░░░   17.72 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 131 characters per prompt
-🎯 One-Shot Prompter — average 1 prompts per session
+📝 Concise Prompter — average 496 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 18/12/2026 04:36:45 UTC
+ Last Updated on 19/12/2026 04:31:00 UTC
 <!--END_SECTION:waka-->
 
 **These Readme stats are generated using github action [awesome-readme-stats](https://github.com/anmol098/waka-readme-stats)**
