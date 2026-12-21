@@ -34,19 +34,19 @@
 
 ---
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-3%2C603%20hrs%202%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-3%2C607%20hrs%205%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-77%20hrs%2037%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-81%20hrs%2039%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-9.09%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-9.71%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 230.4 kB Used in GitHub's Storage 
+> 📦 229.9 kB Used in GitHub's Storage 
  > 
-> 🏆 1,191 Contributions in the Year 2026
+> 🏆 1,211 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
@@ -57,10 +57,10 @@
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                3682 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.92 % 
-🌆 Daytime                7048 commits        ████████░░░░░░░░░░░░░░░░░   30.48 % 
-🌃 Evening                10873 commits       ████████████░░░░░░░░░░░░░   47.02 % 
-🌙 Night                  1522 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.58 % 
+🌞 Morning                4234 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.93 % 
+🌆 Daytime                7861 commits        ████████░░░░░░░░░░░░░░░░░   31.43 % 
+🌃 Evening                11393 commits       ███████████░░░░░░░░░░░░░░   45.55 % 
+🌙 Night                  1522 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   06.09 % 
 ```
 
 
@@ -70,44 +70,47 @@
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-JSON                     36 mins             █████████░░░░░░░░░░░░░░░░   35.24 % 
-Text                     29 mins             ███████░░░░░░░░░░░░░░░░░░   28.95 % 
-Markdown                 28 mins             ███████░░░░░░░░░░░░░░░░░░   28.02 % 
-Bash                     5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.41 % 
-TypeScript               1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.34 % 
+TypeScript               1 hr 38 mins        ███████░░░░░░░░░░░░░░░░░░   28.36 % 
+Text                     1 hr 19 mins        ██████░░░░░░░░░░░░░░░░░░░   23.06 % 
+Markdown                 1 hr 10 mins        █████░░░░░░░░░░░░░░░░░░░░   20.34 % 
+JSON                     54 mins             ████░░░░░░░░░░░░░░░░░░░░░   15.89 % 
+Bash                     15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.58 % 
 
 🔥 Editors: 
-Cursor                   1 hr 42 mins        █████████████████████████   100.00 % 
+Cursor                   5 hrs 35 mins       ████████████████████████░   97.21 % 
+Cursor Agent             9 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.79 % 
 
 💻 Operating System: 
-Mac                      1 hr 42 mins        █████████████████████████   100.00 % 
+Mac                      5 hrs 45 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 32 mins (90.25%)
+⏱ AI Coding Time: 5 hrs 34 mins (96.87%)
 
-✍️ 586 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 12,071 lines written by AI, 9 lines written by hand (99.93% AI-written)
 
 🔤 0 Input Tokens, 0 Output Tokens
 
 💵 $0.00 Estimated AI Cost This Week
 
-🧠 5 AI Sessions, 16 AI Prompts
+🧠 10 AI Sessions, 69 AI Prompts
 
-Claude-Sonnet            483 lines           █████████████████████░░░░   82.28 % 
-Grok                     104 lines           ████░░░░░░░░░░░░░░░░░░░░░   17.72 % 
+Claude-Opus              7,377 lines         ███████████████░░░░░░░░░░   60.10 % 
+Grok                     4,294 lines         █████████░░░░░░░░░░░░░░░░   34.98 % 
+Claude-Sonnet            483 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   03.93 % 
+Auto-Smart               121 lines           ░░░░░░░░░░░░░░░░░░░░░░░░░   00.99 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 100.0% of written lines came from AI
-📝 Concise Prompter — average 496 characters per prompt
-🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 0.0% of changed lines were hand-edited
+🤖 AI-Driven — 99.93% of written lines came from AI
+📄 Detailed Prompter — average 809 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
+🚀 High AI Trust — 0.07% of changed lines were hand-edited
 ```
 
 
- Last Updated on 20/12/2026 04:11:35 UTC
+ Last Updated on 21/12/2026 04:45:13 UTC
 <!--END_SECTION:waka-->
 
 **These Readme stats are generated using github action [awesome-readme-stats](https://github.com/anmol098/waka-readme-stats)**
