@@ -70,45 +70,45 @@
 🕑︎ Time Zone: America/Sao_Paulo
 
 💬 Programming Languages: 
-TypeScript               2 hrs 46 mins       ████████░░░░░░░░░░░░░░░░░   30.85 % 
-Text                     1 hr 58 mins        █████░░░░░░░░░░░░░░░░░░░░   21.95 % 
-JSON                     1 hr 30 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.67 % 
-Markdown                 44 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.19 % 
-Bash                     41 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.75 % 
+TypeScript               46 mins             █████████░░░░░░░░░░░░░░░░   37.94 % 
+Markdown                 25 mins             █████░░░░░░░░░░░░░░░░░░░░   21.06 % 
+Bash                     16 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.85 % 
+Text                     16 mins             ███░░░░░░░░░░░░░░░░░░░░░░   13.36 % 
+Image (png)              9 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.70 % 
 
 🔥 Editors: 
-Cursor                   8 hrs 12 mins       ███████████████████████░░   91.13 % 
-Cursor Agent             48 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.87 % 
+Cursor                   2 hrs 1 min         █████████████████████████   99.57 % 
+Cursor Agent             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.43 % 
 
 💻 Operating System: 
-Mac                      9 hrs               █████████████████████████   100.00 % 
+Mac                      2 hrs 2 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 8 hrs 43 mins (96.81%)
+⏱ AI Coding Time: 2 hrs 2 mins (100.0%)
 
-✍️ 4,873 lines written by AI, 12 lines written by hand (99.75% AI-written)
+✍️ 859 lines written by AI, 2 lines written by hand (99.77% AI-written)
 
 🔤 0 Input Tokens, 0 Output Tokens
 
 💵 $0.00 Estimated AI Cost This Week
 
-🧠 8 AI Sessions, 115 AI Prompts
+🧠 2 AI Sessions, 25 AI Prompts
 
-Auto-Smart               3,123 lines         ███████████████░░░░░░░░░░   58.99 % 
-Grok                     2,171 lines         ██████████░░░░░░░░░░░░░░░   41.01 % 
+Grok                     1,168 lines         ████████████████████████░   94.65 % 
+Auto-Smart               66 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   05.35 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 99.75% of written lines came from AI
-📝 Concise Prompter — average 285 characters per prompt
-🔁 Iterative Prompter — average 14 prompts per session
-🚀 High AI Trust — 0.26% of changed lines were hand-edited
+🤖 AI-Driven — 99.77% of written lines came from AI
+📝 Concise Prompter — average 162 characters per prompt
+🔁 Iterative Prompter — average 12 prompts per session
+🚀 High AI Trust — 0.16% of changed lines were hand-edited
 ```
 
 
- Last Updated on 28/12/2026 05:25:36 UTC
+ Last Updated on 29/12/2026 06:28:56 UTC
 <!--END_SECTION:waka-->
 
 **These Readme stats are generated using github action [awesome-readme-stats](https://github.com/anmol098/waka-readme-stats)**
